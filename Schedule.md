@@ -25,17 +25,14 @@ _(Subject to change)_
 4. **Tuesday 4/12/2022**
     - **Due:**
         * [HW4 - Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW4)
-<!--
     - **Assignment:**
-        * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
-        * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
--->
+        * HW5
 
 5. **Thursday 4/14/2022** 
     - **Due:**
-<!--        * [HW4 - assignment](https://github.com/ndm736/ME433_2022/wiki/HW4) -->
+        * HW5
     - **Assignment:**
-<!--        * [assignment](https://github.com/ndm736/ME433_2022/wiki/HW3) -->
+        * HW6
 
 6. **Tuesday 4/19/2022**
 <!--
