@@ -3,18 +3,24 @@
 _(Subject to change)_
 
 1. **Thursday 3/31/2022** 
-    - **Assignment:**
-        * Check your [installations](https://github.com/ndm736/ME433_2022/wiki/Installations) and make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2022/wiki/Github) 
+    - **Due:**
+        * Make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2022/wiki/Github) 
         * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2022/wiki/HW1)
-        * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
+    - **Assignment:**
+        * Check your [installations](https://github.com/ndm736/ME433_2022/wiki/Installations)
+        * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
 
 2. **Tuesday 4/5/2022** 
+    - **Due:**
+        * [HW2 - PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
     - **Assignment:**
-        * Check your [installations](https://github.com/ndm736/ME433_2022/wiki/Installations) and make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2022/wiki/Github) 
-        * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2022/wiki/HW1)
         * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
 
 3. **Thursday 4/7/2022** 
+    - **Due:**
+        * [HW2 - PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
+    - **Assignment:**
+        * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
 
 4. **Tuesday 4/12/2022**
 <!--
