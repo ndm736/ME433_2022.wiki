@@ -14,6 +14,8 @@ _(Subject to change)_
         * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2022/wiki/HW1)
         * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
 
+3. **Thursday 4/7/2022** 
+
 4. **Tuesday 4/12/2022**
 <!--
     - **Due:**
@@ -24,18 +26,27 @@ _(Subject to change)_
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
 -->
+
+5. **Thursday 4/14/2022** 
+
 6. **Tuesday 4/19/2022**
 <!--
     - **Due:** 
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
 -->
+
+7. **Thursday 4/21/2022** 
+
 8. **Tuesday 4/26/2022**
 <!--
     - **Assignment:**
         * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
         * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
 -->
+
+9. **Thursday 4/28/2022** 
+
 10. **Tuesday 5/3/2022**
 <!--
     - **Due:** 
@@ -44,6 +55,9 @@ _(Subject to change)_
         * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
 -->
+
+11. **Thursday 5/5/2022** 
+
 12. **Tuesday 5/10/2022**
 <!--
     - **Due:** 
@@ -52,6 +66,9 @@ _(Subject to change)_
     - **Assignment:**
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2022/wiki/HW10)
 -->
+
+13. **Thursday 5/12/2022** 
+
 14. **Tuesday 5/17/2022**
 <!--
     - **Due:** 
@@ -61,7 +78,10 @@ _(Subject to change)_
         * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
         * [IMU](https://github.com/ndm736/ME433_2022/wiki/HW11)
 -->
-16. **Tuesday 5/24/2022**
+15. **Thursday 5/19/2022**
+
+16. **Tuesday 5/24/2022** 
+
 <!--
     - **Due:** 
         * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
@@ -73,6 +93,9 @@ _(Subject to change)_
         * [Soldering and Camera](https://github.com/ndm736/ME433_2022/wiki/HW15)
         * [Tech Cup Prep](https://github.com/ndm736/ME433_2022/wiki/HW16)
 -->
+
+17. **Thursday 5/26/2022** 
+
 18. **Tuesday 5/31/2022**
 <!--
     - **Due:** 
@@ -81,11 +104,12 @@ _(Subject to change)_
     - **Assignment:**
         * [External Memory](https://github.com/ndm736/ME433_2022/wiki/HW12)
 -->
-20. **Thursday 6/2/2022**
+
+19. **Thursday 6/2/2022** 
 <!--
     - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 -->
-21. **Thursday 6/9/2022**  
+20. **Thursday 6/9/2022**  
         * ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM  
 
 **Git content and Canvas demo videos are due by Thursday, June 9, at 5pm.**  
