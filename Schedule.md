@@ -40,10 +40,7 @@ _(Subject to change)_
     - **Assignment:**
         * HW7 I2C IO expander
 
-7. **Thursday 4/21/2022** - Guest lecturer, display and font
-<!--
-Nick out NOLA
--->
+7. **Thursday 4/21/2022** - Guest lecturer, display and font 
     - **Due:**
         * HW7 I2C IO expander
     - **Assignment:**
@@ -86,18 +83,12 @@ Nick out NOLA
         * HW14 Pico camera
 
 14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
-<!--
-Nick out HI
--->
     - **Due:**
         * HW14 Pico camera
     - **Assignment:**
         * HW15 Filter and DSP
 
 15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
-<!--
-Nick out HI
--->
     - **Due:**
         * HW15 Filter and DSP
     - **Assignment:**
