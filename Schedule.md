@@ -30,15 +30,15 @@ _(Subject to change)_
 
 8. **Tuesday 4/26/2022**
     - **Assignment:**
-        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
+#        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
+#        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
 
 10. **Tuesday 5/3/2022**
     - **Due:** 
-        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
+#        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
     - **Assignment:**
-        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
-        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
+#        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
+#        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
 
 12. **Tuesday 5/10/2022**
     - **Due:** 
