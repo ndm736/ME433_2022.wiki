@@ -22,7 +22,7 @@ These are the minimum connections necessary to make the PIC work, but with no in
 Build the circuit as neatly as you can, we will use it all quarter. Power your board and make sure the 3.3V is still the correct value (no shorts). **Take a photo of your circuit diagram and a photo of your circuit**.
 
 ### Program the PIC32
-[Programming a bare PIC32](https://youtu.be/FpinB-9w4zM)
+[Video on programming a bare PIC32](https://youtu.be/FpinB-9w4zM) (note we're using the internal Fast RC oscillator, not an external osc)
 
 Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW2 folder in your repo. Copy the [code template](https://github.com/ndm736/ME433_2022/blob/main/main_template.c) over the main.c file. I left the pragma values in the template as the letter X. Microchip doesn't put these pragma values in the datasheet, instead the definitions are part of the XC32 compiler. The documentation is in an html file, something like
 
