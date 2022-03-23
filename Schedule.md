@@ -40,7 +40,10 @@ _(Subject to change)_
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
 -->
 
-7. **Thursday 4/21/2022** 
+7. **Thursday 4/21/2022** - Guest lecturer
+<!--
+Nick out NOLA
+-->
 
 8. **Tuesday 4/26/2022**
 <!--
@@ -73,7 +76,10 @@ _(Subject to change)_
 
 13. **Thursday 5/12/2022** 
 
-14. **Tuesday 5/17/2022**
+14. **Tuesday 5/17/2022** - Guest lecturer
+<!--
+Nick out HI
+-->
 <!--
     - **Due:** 
         * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6)
@@ -82,7 +88,10 @@ _(Subject to change)_
         * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
         * [IMU](https://github.com/ndm736/ME433_2022/wiki/HW11)
 -->
-15. **Thursday 5/19/2022**
+15. **Thursday 5/19/2022** - Guest lecturer
+<!--
+Nick out HI
+-->
 
 16. **Tuesday 5/24/2022** 
 
