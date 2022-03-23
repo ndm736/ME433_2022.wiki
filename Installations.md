@@ -8,4 +8,4 @@ Make an account on [Onshape](https://www.onshape.com/), my favorite CAD software
 
 Download and make an account for [Eagle CAD](https://www.autodesk.com/products/eagle/free-download), which is CAD for printed circuit boards.  
 
-We'll use Python for communication with your computer, and some data analysis. There are many ways to install Python, and you might already have it (OSX and Linux). I prefer to install [python by itself](https://www.python.org/downloads/) and then add modules with PIP (https://pip.pypa.io/en/stable/installation/).
+We'll use Python for communication with your computer, and some data analysis. There are many ways to install Python, and you might already have it (OSX and Linux). I prefer to install [python by itself](https://www.python.org/downloads/) and then add modules with [pip] (https://pip.pypa.io/en/stable/installation/).
