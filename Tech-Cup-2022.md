@@ -11,4 +11,5 @@ The deliverables, in a folder called TechCup in your repo, are:
 * An image of a full circuit diagram
 * A description of your line finding algorithm, your motor control algorithm, and your communication protocol between the Pic and Pico, in a pdf or text document
 * Your Pic and Pico code, fully commented
+
 As well as a video of your robot on the race track, uploaded to Canvas.
