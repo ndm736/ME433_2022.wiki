@@ -1,6 +1,6 @@
 ## Syllabus for 2022
 
-***Prerequisite: ME333: Introduction to Mechatronics - you will be very lost without this class***
+***Prerequisite: ME333: Introduction to Mechatronics - we are picking up where this class left off***
 
 This is an advanced class in mechatronic systems prototyping, open to graduate and undergraduate students. In this course you will learn how to design, solder, and debug a printed circuit board (PCB), learn advanced digital communication protocols like SPI and I2C, create physical prototypes with a laser cutter and 3d printer, and advanced signal processing. The course will be hosted on Canvas, Github, and Youtube. ***An assignment or demo will likely be due in every class.*** Throughout the course we will build a project involving an IMU and LCD, communication between microcontrollers, reading data from a camera, and building a small mobile robot.
 
