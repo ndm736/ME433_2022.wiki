@@ -5,7 +5,7 @@ _(Subject to change)_
 1. **Thursday 3/31/2022** 
     - **Due:**
         * Make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2022/wiki/Github) 
-        * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2022/wiki/HW1)
+        * Join the ME433.Kitchen repo and [HW1 - enter your recipe](https://github.com/ndm736/ME433_2022/wiki/HW1)
     - **Assignment:**
         * Check your [installations](https://github.com/ndm736/ME433_2022/wiki/Installations)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
@@ -18,7 +18,7 @@ _(Subject to change)_
 
 3. **Thursday 4/7/2022** 
     - **Due:**
-        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW3)
+        * [HW3 - UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW3)
     - **Assignment:**
         * HW4
 
