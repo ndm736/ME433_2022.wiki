@@ -12,6 +12,6 @@ The repo with the content is [https://github.com/ndm736/ME433.Kitchen](https://g
 - Wait a minute or two for the site to update, and check what it looks like at [https://ndm736.github.io/ME433.Kitchen/](https://ndm736.github.io/ME433.Kitchen/)
 - If necessary, continue to edit and push your changes until you are done.
 
-This exercise is kind of an experiment, it is inevitable that someone accidentally deletes a huge section of other people's work. Don't worry if you do it, we can fix it. Normally only a handful of people would have merging permissions, and people without would make a fork of the main project and a pull request when they want to push their changes into the main code. But this is a learning experience, so let's see how it goes.
+This exercise is kind of an experiment, it is inevitable that someone accidentally deletes a huge section of other people's work. Don't worry if you do it, we can fix it. Normally on a project only a handful of people would have merging permissions, and people without would make a fork of the main project and a pull request when they want to push their changes into the main code. But this is a learning experience, so let's see how it goes.
 
 In Canvas for the HW1 assignment, submit a link to the specific page for your recipe.
