@@ -14,13 +14,13 @@ _(Subject to change)_
     - **Due:**
         * [HW2 - PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
     - **Assignment:**
-        * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
+        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW3)
 
 3. **Thursday 4/7/2022** 
     - **Due:**
-        * [HW2 - PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW2)
+        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW3)
     - **Assignment:**
-        * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
+        * HW4
 
 4. **Tuesday 4/12/2022**
 <!--
