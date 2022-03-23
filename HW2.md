@@ -8,7 +8,7 @@ Take a look at the [Pololu product page for the D24V5F3 regulator](https://www.p
 You can use a multimeter, oscilloscope, or nScope to verify the voltages. Note that an oscilloscope or nScope need to have common ground with the circuit to get correct readings, so be sure to attach the ground from your circuit to the oscilloscope or nScope ground.
 
 ### Build the PIC32 circuit
-[The minimum required PIC32 circuit](https://youtu.be/4iFpqqRoA2E)
+[Video on the minimum required PIC32 circuit](https://youtu.be/4iFpqqRoA2E) (note we're not using the external oscillator this year)
 
 As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](https://github.com/ndm736/ME433_2022/blob/main/img/pic32mx1xx_pins.png) is a useful cheat sheet.
 * Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works). The capacitor is supposed to be as close to the pins as possible, to suppress noise that might make the PIC turn off if the power line fluctuates. 
