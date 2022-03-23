@@ -110,6 +110,6 @@ _(Subject to change)_
     - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 -->
 20. **Thursday 6/9/2022**  
-        * **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
+    - **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
 
 **Git content and Canvas demo videos are due by Thursday, June 9, at 5pm.**  
