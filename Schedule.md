@@ -15,6 +15,7 @@ _(Subject to change)_
         * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
 
 4. **Tuesday 4/12/2022**
+<!--
     - **Due:**
         * Submit your git name on Canvas and add me as a collaborator to your repo
         * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2022/wiki/HW1)
@@ -22,7 +23,7 @@ _(Subject to change)_
     - **Assignment:**
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
-
+-->
 6. **Tuesday 4/19/2022**
     - **Due:** 
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
@@ -30,15 +31,15 @@ _(Subject to change)_
 
 8. **Tuesday 4/26/2022**
     - **Assignment:**
-#        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
-#        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
+        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
 
 10. **Tuesday 5/3/2022**
     - **Due:** 
-#        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
+        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
     - **Assignment:**
-#        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
-#        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
+        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
+        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
 
 12. **Tuesday 5/10/2022**
     - **Due:** 
