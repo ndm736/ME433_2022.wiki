@@ -32,98 +32,103 @@ _(Subject to change)_
     - **Due:**
         * HW5
     - **Assignment:**
-        * HW6
+        * HW6 SPI DAC
 
 6. **Tuesday 4/19/2022**
-<!--
-    - **Due:** 
-        * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
-        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
--->
+    - **Due:**
+        * HW6 SPI DAC
+    - **Assignment:**
+        * HW7 I2C IO expander
 
-7. **Thursday 4/21/2022** - Guest lecturer
+7. **Thursday 4/21/2022** - Guest lecturer, display and font
 <!--
 Nick out NOLA
 -->
+    - **Due:**
+        * HW7 I2C IO expander
+    - **Assignment:**
+        * HW8 I2C OLED
 
 8. **Tuesday 4/26/2022**
-<!--
+    - **Due:**
+        * HW8 I2C OLED
     - **Assignment:**
-        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6) This can take a while, due in May.
--->
+        * HW9 SPI LCD
 
 9. **Thursday 4/28/2022** 
+    - **Due:**
+        * HW9 SPI LCD
+    - **Assignment:**
+        * HW10 Accelerometer
 
 10. **Tuesday 5/3/2022**
-<!--
-    - **Due:** 
-        * [UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW5)
+    - **Due:**
+        * HW10 Accelerometer
     - **Assignment:**
-        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
-        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
--->
+        * HW11 Neopixel
 
 11. **Thursday 5/5/2022** 
+    - **Due:**
+        * HW11 Neopixel
+    - **Assignment:**
+        * HW12 Programming the Pico
 
 12. **Tuesday 5/10/2022**
-<!--
-    - **Due:** 
-        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW7)
-        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2022/wiki/HW8)
+    - **Due:**
+        * HW12 Programming the Pico
     - **Assignment:**
-        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2022/wiki/HW10)
--->
+        * HW13 PWM, Pico display, communication between uC
 
 13. **Thursday 5/12/2022** 
-
-14. **Tuesday 5/17/2022** - Guest lecturer
-<!--
-Nick out HI
--->
-<!--
-    - **Due:** 
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW6)
-        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2022/wiki/HW10)
+    - **Due:**
+        * HW13 PWM, Pico display, communication between uC
     - **Assignment:**
-        * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
-        * [IMU](https://github.com/ndm736/ME433_2022/wiki/HW11)
--->
-15. **Thursday 5/19/2022** - Guest lecturer
+        * HW14 Pico camera
+
+14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
 <!--
 Nick out HI
 -->
+    - **Due:**
+        * HW14 Pico camera
+    - **Assignment:**
+        * HW15 Filter and DSP
+
+15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
+<!--
+Nick out HI
+-->
+    - **Due:**
+        * HW15 Filter and DSP
+    - **Assignment:**
+        * HW16 Motor control
 
 16. **Tuesday 5/24/2022** 
-
-<!--
-    - **Due:** 
-        * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
-        * [IMU](https://github.com/ndm736/ME433_2022/wiki/HW11)
+    - **Due:**
+        * HW16 Motor Control
     - **Assignment:**
-        * [External Memory](https://github.com/ndm736/ME433_2022/wiki/HW12)
-        * [I2S Speaker](https://github.com/ndm736/ME433_2022/wiki/HW13)
-        * [Motor Control](https://github.com/ndm736/ME433_2022/wiki/HW14)
-        * [Soldering and Camera](https://github.com/ndm736/ME433_2022/wiki/HW15)
-        * [Tech Cup Prep](https://github.com/ndm736/ME433_2022/wiki/HW16)
--->
+        * HW17 - CAD, laser cut, 3d print
 
 17. **Thursday 5/26/2022** 
+    - **Due:**
+        * HW17 - CAD, laser cut, 3d print
+    - **Assignment:**
+        * HW18 - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 18. **Tuesday 5/31/2022**
-<!--
-    - **Due:** 
-        * [ST7789 Display](https://github.com/ndm736/ME433_2022/wiki/HW9)
-        * [IMU](https://github.com/ndm736/ME433_2022/wiki/HW11)
+    - **Due:**
+        * Work on Tech Cup
     - **Assignment:**
-        * [External Memory](https://github.com/ndm736/ME433_2022/wiki/HW12)
--->
+        * Work on Tech Cup
 
 19. **Thursday 6/2/2022** 
-<!--
-    - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
--->
+    - **Due:**
+        * Work on Tech Cup
+    - **Assignment:**
+        * Work on Tech Cup
+
 20. **Thursday 6/9/2022**  
+    - **Tech Cup, 3-5pm**  
     - **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
 
 **Git content and Canvas demo videos are due by Thursday, June 9, at 5pm.**  
