@@ -24,7 +24,7 @@ Build the circuit as neatly as you can, we will use it all quarter. Power your b
 ### Program the PIC32
 [Programming a bare PIC32](https://youtu.be/FpinB-9w4zM)
 
-Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW2 folder in your repo. Copy the [code template]() over the main.c file. I left the pragma values in the template as the letter X. Microchip doesn't put these pragma values in the datasheet, instead the definitions are part of the XC32 compiler. The documentation is in an html file, something like
+Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW2 folder in your repo. Copy the [code template](https://github.com/ndm736/ME433_2022/blob/main/main_template.c) over the main.c file. I left the pragma values in the template as the letter X. Microchip doesn't put these pragma values in the datasheet, instead the definitions are part of the XC32 compiler. The documentation is in an html file, something like
 
 (some installation path)/Microchip/xc32/v2.50/docs/config_docs/32mx170f256b.html
 
