@@ -20,14 +20,12 @@ _(Subject to change)_
     - **Due:**
         * [HW3 - UART to USB communication](https://github.com/ndm736/ME433_2022/wiki/HW3)
     - **Assignment:**
-        * HW4
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW4)
 
 4. **Tuesday 4/12/2022**
-<!--
     - **Due:**
-        * Submit your git name on Canvas and add me as a collaborator to your repo
-        * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2022/wiki/HW1)
-        * [Practice some signal processing](https://github.com/ndm736/ME433_2022/wiki/HW2)
+        * [HW4 - Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW4)
+<!--
     - **Assignment:**
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2022/wiki/HW3)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2022/wiki/HW4)
