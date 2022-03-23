@@ -2,12 +2,14 @@ There are three parts to this assignment. First, build and test the 3.3V regulat
 
 ### Build and test the 3.3V regulator
 [Video on making 3.3V](https://youtu.be/s3L-WF0dwgs)
+
 Take a look at the [Pololu product page for the D24V5F3 regulator](https://www.pololu.com/product/2842). Using the [Adafruit micro USB breakout](https://www.adafruit.com/product/1833), check that you have 5V between the 5V and GND pins. Use 5V as the input to the D24V5F3, and see if you get 3.3V out. Add a red LED in series with a 330 ohm resistor to the 3.3V output voltage, and check the voltage again (the LED should be on!). We'll use 3.3V and ground a lot, so make the rails on your breadboard 3.3V and ground according to the color code on the breadboard.
 
 You can use a multimeter, oscilloscope, or nScope to verify the voltages. Note that an oscilloscope or nScope need to have common ground with the circuit to get correct readings, so be sure to attach the ground from your circuit to the oscilloscope or nScope ground.
 
 ### Build the PIC32 circuit
 [The minimum required PIC32 circuit](https://youtu.be/4iFpqqRoA2E)
+
 As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](https://github.com/ndm736/ME433_2022/blob/main/img/pic32mx1xx_pins.png) is a useful cheat sheet.
 * Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works). The capacitor is supposed to be as close to the pins as possible, to suppress noise that might make the PIC turn off if the power line fluctuates. 
 * Connect the VCAP pin to a 10uF capacitor to GND, note that the 10uF capacitor is polarized. 
@@ -21,7 +23,8 @@ Build the circuit as neatly as you can, we will use it all quarter. Power your b
 
 ### Program the PIC32
 [Programming a bare PIC32](https://youtu.be/FpinB-9w4zM)
-Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW4 folder in your repo. Copy the [code template](https://github.com/ndm736/ME433_2021/blob/master/main_template.c) over the main.c file. I left the pragma values in the template as the letter X. Microchip doesn't put these pragma values in the datasheet, instead their definitions are part of the XC32 compiler. The documentation is in an html file, something like
+
+Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW2 folder in your repo. Copy the [code template]() over the main.c file. I left the pragma values in the template as the letter X. Microchip doesn't put these pragma values in the datasheet, instead the definitions are part of the XC32 compiler. The documentation is in an html file, something like
 
 (some installation path)/Microchip/xc32/v2.50/docs/config_docs/32mx170f256b.html
 
