@@ -32,6 +32,10 @@ _(Subject to change)_
 -->
 
 5. **Thursday 4/14/2022** 
+    - **Due:**
+<!--        * [HW4 - assignment](https://github.com/ndm736/ME433_2022/wiki/HW4) -->
+    - **Assignment:**
+<!--         * [assignment](https://github.com/ndm736/ME433_2022/wiki/HW3) -->
 
 6. **Tuesday 4/19/2022**
 <!--
