@@ -2,7 +2,21 @@ The Tech Cup is a line following race. Your assignment is to build a mobile robo
 
 Example images
 
-![](git)
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-2018.jpg)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-2018-robots.JPG)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-2015-robots.JPG)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-phone-camera.JPG)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-camera-2.JPG)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-caster.JPG)
+
+![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-2016-winners.JPG)
+
+
 
 Use the Raspberry Pi Pico to read the camera and find the line. Have the Pic read data from the Pico and control two brushed DC motors to drive the robot. Build the robot out of laser cut acrylic and 3d printed parts. It is up to you whether to try to go fast, have neat features, or just look cool. 
 
