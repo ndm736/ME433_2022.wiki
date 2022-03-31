@@ -12,7 +12,7 @@ You can use a multimeter, oscilloscope, or nScope to verify the voltages. Note t
 
 As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](https://github.com/ndm736/ME433_2022/blob/main/img/pic32mx1xx_pins.png) is a useful cheat sheet.
 * Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works). The capacitor is supposed to be as close to the pins as possible, to suppress noise that might make the PIC turn off if the power line fluctuates. 
-* Connect the VCAP pin to a 10uF capacitor to GND, note that the 10uF capacitor is polarized. 
+* Connect the VCAP pin to a 10uF capacitor to GND (these are ceramic 10uF so they are not polarized, but note that capacitors >1uF are typically polarized) 
 * Use the long header pins to connect the [MPLAB Snap programmer](https://github.com/ndm736/ME433_2022/blob/main/img/mplab_snap_pins.png) to the breadboard. Pin one of the Snap is labeled with a black triangle. Connect the Snap VDD to 3.3V and GND to GND. Connect PGD to PGED1 and PGC to PGEC1 of the PIC. Connect the Snap MCLR to MCLR of the PIC. 
 * Connect MCLR to a 10k pull-up resistor and a pushbutton to GND, this is the Reset button. 
 These are the minimum connections necessary to make the PIC work, but with no inputs or outputs it is hard to tell, so we'll add an LED and a User button.
