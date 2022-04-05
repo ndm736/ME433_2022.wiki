@@ -29,7 +29,9 @@ We haven't covered some of the components that the PCB needs, so you'll have to 
 
 You can find part numbers and datasheets on the [Parts kit list](google doc)
 
-We will use the slide switch to change between the USB power source and a battery. The h-bridge will connect to 2 brushed DC gearmotors, and the IO expander can be used to add more components like LEDs and buttons. The camera uses a lot of pins, so the PIC will be able to use the display or the UART-USB converted, but not both at the same time.
+We will use the slide switch to change between the USB power source and a battery. The h-bridge will connect to 2 brushed DC gearmotors, and the IO expander can be used to add more components like LEDs and buttons. The camera uses a lot of pins, so the PIC will be able to use the display or the UART-USB converted, but not both at the same time. 
+
+The related Eagle files are in [here](https://github.com/ndm736/ME433_2022/tree/main/eagle).
 
 Here is my circuit diagram:
 ![PIC32MX 2022 circuit diagram](png)
