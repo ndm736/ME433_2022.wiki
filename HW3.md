@@ -21,10 +21,10 @@ or an input:
 
 ![input table](https://github.com/ndm736/ME433_2022/blob/main/img/pix32mx_input_pin_table.PNG)  
 For example, if you pick pin B3 for the PIC U1TX and pin A2 for the PIC U1RX, the code looks like:  
-'''
+```
     U1RXRbits.U1RXR = 0b0000; // Set A2 to U1RX
     RPB3Rbits.RPB3R = 0b0001; // Set B3 to U1TX
-'''
+```
 
 Take a look at the UART initialization function from the NU32 library, [here](https://github.com/ndm736/ME433_2022/tree/main/uart). Edit this code to initialize your UART at 230400 baud, with 8N1, and without the RTS and CTS pins. [(Section 21)](https://ww1.microchip.com/downloads/en/DeviceDoc/60001107H.pdf) is the family reference manual on the UART.
 
