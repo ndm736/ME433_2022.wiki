@@ -25,6 +25,7 @@ Here is the list of components that will go on the board:
 * 0.1uF and 10uF capacitors
 * Pushbuttons
 * Adafruit [CP2104 Friend](https://www.adafruit.com/product/3309)
+* SSD1306 128x32 I2C [OLED display](https://www.amazon.com/Organizer-Display-SSD1306-3-3V-5V-Arduino/dp/B07WJZF4T6/ref=sr_1_8?keywords=SSD1306&qid=1649295974&sr=8-8)  
 
 We will use the slide switch to change between the CP2104 power source and a battery.   
 
