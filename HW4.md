@@ -28,15 +28,15 @@ Here is the list of components that will go on the board:
 
 We will use the slide switch to change between the CP2104 power source and a battery.   
 
-In a few weeks I will give you another PCB that holds an h-bridge
+In a few weeks I will give you another PCB that holds an h-bridge, a Raspberry Pi Pico, and some other goodies. Your PCB must be able to communicate with this PCB, so you must have header pins on the side of your board in a specific place and order, copy the information from my board layout below.  
 
-The related Eagle files are in [here](https://github.com/ndm736/ME433_2022/tree/main/eagle).
+The related Eagle files are in [here](https://github.com/ndm736/ME433_2022/tree/main/eagle).  
 
-Here is my circuit diagram:
-![PIC32MX 2022 circuit diagram](png)
+Here is my circuit diagram:  
+![PIC32MX 2022 circuit diagram](png)  
 
-Here is my board layout:
-![PIC32MX 2022 board layout](png)
+Here is my board layout:  
+![PIC32MX 2022 board layout](png)  
 
 Follow along with the following videos to make your library, schematic, and board layout:  
 
