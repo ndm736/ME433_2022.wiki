@@ -13,23 +13,22 @@ The steps are:
 
 Using Eagle, this means we will make a library (.lbr file), then a schematic (.sch), then the layout (.brd file), and finally the gerbers (7 different file types). We will double check the gerber files by viewing them online, and another good check is to print the design on paper and put the chips on the paper to make sure that they fit. Eagle has good error checking to prevent short circuits, but there is plenty of opportunity for us to introduce design errors by flipping pins or designing parts upside down.  
 
-We haven't covered some of the components that the PCB needs, so you'll have to trust that I have picked the right pins on the PIC to make them work. Here is the list of components that will go on the board:
+A PCB is made of FR4 (a type of fiberglass), with copper on either side etched to form wires, solder mask on top of the copper (to protect the copper from shorts and oxidation), and silkscreen print for labels. Plated holes called vias connect the copper through the FR4.  
+
+Here is the list of components that will go on the board:  
 
 * PIC32MX170F256B, plugged into a [socket](https://www.digikey.com/en/products/detail/on-shore-technology-inc/ED281DT/4147600)
-* Pololu 3.3V regulator
-* [Micro USB connector](https://www.digikey.com/en/products/detail/amphenol-icc-fci/10118194-0001LF/2785389)
-* [Slide switch](https://cdn-shop.adafruit.com/datasheets/EG1218draw.pdf)
+* Pololu [3.3V regulator](https://www.pololu.com/product/2842)
+* [Slide switch](https://www.digikey.com/en/products/detail/c-k/JS202011CQN/1640097)
 * 3mm LEDs
 * 1/4W resistors
 * 0.1uF and 10uF capacitors
 * Pushbuttons
-* Adafruit CP2104 Friend
-* STM7789 IPS Display
-* [Pololu DRV8835](https://www.pololu.com/product/2135) h-bridge breakout
+* Adafruit [CP2104 Friend](https://www.adafruit.com/product/3309)
 
-You can find part numbers and datasheets on the [Parts kit list](google doc)
+We will use the slide switch to change between the CP2104 power source and a battery.   
 
-We will use the slide switch to change between the USB power source and a battery. The h-bridge will connect to 2 brushed DC gearmotors, and the IO expander can be used to add more components like LEDs and buttons. The camera uses a lot of pins, so the PIC will be able to use the display or the UART-USB converted, but not both at the same time. 
+In a few weeks I will give you another PCB that holds an h-bridge
 
 The related Eagle files are in [here](https://github.com/ndm736/ME433_2022/tree/main/eagle).
 
@@ -39,13 +38,7 @@ Here is my circuit diagram:
 Here is my board layout:
 ![PIC32MX 2022 board layout](png)
 
-Follow along with the following videos to make your library, schematic, and board layout:
-
-[Make an Eagle library 2022]()  
-
-[Make an Eagle schematic 2022]()  
-
-[Make an Eagle board 2022]() 
+Follow along with the following videos to make your library, schematic, and board layout:  
 
 [Make an Eagle library 2021](https://youtu.be/yBeBbdB5kKs)  
 
