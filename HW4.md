@@ -34,10 +34,10 @@ In a few weeks I will give you another PCB that holds an h-bridge, a Raspberry P
 The related Eagle files are in [here](https://github.com/ndm736/ME433_2022/tree/main/eagle).  
 
 Here is my circuit diagram:  
-![PIC32MX 2022 circuit diagram](png)  
+![PIC32MX 2022 circuit diagram](https://github.com/ndm736/ME433_2022/blob/main/eagle/me433-2022-sch.png)  
 
 Here is my board layout:  
-![PIC32MX 2022 board layout](png)  
+![PIC32MX 2022 board layout](https://github.com/ndm736/ME433_2022/blob/main/eagle/me433-2022-pcb.png)  
 
 Follow along with the following videos to make your library, schematic, and board layout:  
 
