@@ -26,85 +26,85 @@ _(Subject to change)_
     - **Due:**
         * [HW4 - Design a PCB in Eagle](https://github.com/ndm736/ME433_2022/wiki/HW4)
     - **Assignment:**
-        * HW5
+        * Keep working on PCB design in Eagle
 
 5. **Thursday 4/14/2022** 
     - **Due:**
-        * HW5
+        * Eagle files
     - **Assignment:**
-        * HW6 SPI DAC
+        * HW5 SPI DAC
 
 6. **Tuesday 4/19/2022**
     - **Due:**
-        * HW6 SPI DAC
+        * HW5 SPI DAC
     - **Assignment:**
-        * HW7 I2C IO expander
+        * HW6 I2C IO expander
 
 7. **Thursday 4/21/2022** - Guest lecturer, display and font 
     - **Due:**
-        * HW7 I2C IO expander
+        * HW6 I2C IO expander
     - **Assignment:**
-        * HW8 I2C OLED
+        * HW7 I2C OLED
 
 8. **Tuesday 4/26/2022**
     - **Due:**
-        * HW8 I2C OLED
+        * HW7 I2C OLED
     - **Assignment:**
-        * HW9 SPI LCD
+        * HW8 SPI LCD
 
 9. **Thursday 4/28/2022** 
     - **Due:**
-        * HW9 SPI LCD
+        * HW8 SPI LCD
     - **Assignment:**
-        * HW10 Accelerometer
+        * HW9 Accelerometer
 
 10. **Tuesday 5/3/2022**
     - **Due:**
-        * HW10 Accelerometer
+        * HW9 Accelerometer
     - **Assignment:**
-        * HW11 Neopixel
+        * HW10 Neopixel
 
 11. **Thursday 5/5/2022** 
     - **Due:**
-        * HW11 Neopixel
+        * HW10 Neopixel
     - **Assignment:**
-        * HW12 Programming the Pico
+        * HW11 Programming the Pico
 
 12. **Tuesday 5/10/2022**
     - **Due:**
-        * HW12 Programming the Pico
+        * HW11 Programming the Pico
     - **Assignment:**
-        * HW13 PWM, Pico display, communication between uC
+        * HW12 PWM, Pico display, communication between uC
 
 13. **Thursday 5/12/2022** 
     - **Due:**
-        * HW13 PWM, Pico display, communication between uC
+        * HW12 PWM, Pico display, communication between uC
     - **Assignment:**
-        * HW14 Pico camera
+        * HW13 Pico camera
 
 14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
     - **Due:**
-        * HW14 Pico camera
+        * HW13 Pico camera
     - **Assignment:**
-        * HW15 Filter and DSP
+        * HW14 Filter and DSP
 
 15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
     - **Due:**
-        * HW15 Filter and DSP
+        * HW14 Filter and DSP
     - **Assignment:**
-        * HW16 Motor control
+        * HW15 Motor control
 
 16. **Tuesday 5/24/2022** 
     - **Due:**
-        * HW16 Motor Control
+        * HW15 Motor Control
     - **Assignment:**
-        * HW17 - CAD, laser cut, 3d print
+        * HW16 - CAD, laser cut, 3d print
 
 17. **Thursday 5/26/2022** 
     - **Due:**
-        * HW17 - CAD, laser cut, 3d print
+        * HW16 - CAD, laser cut, 3d print
     - **Assignment:**
-        * HW18 - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
+        * HW17 - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 18. **Tuesday 5/31/2022**
     - **Due:**
