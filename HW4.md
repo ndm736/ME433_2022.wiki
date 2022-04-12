@@ -41,6 +41,12 @@ Here is my board layout:
 
 Follow along with the following videos to make your library, schematic, and board layout:  
 
+[Make an Eagle library 2022](https://youtu.be/gEhwrjGiKQI)  
+
+[Make an Eagle schematic 2022](https://youtu.be/_n-xrP97hdM)   
+
+[Make an Eagle board 2022](https://youtu.be/Q8Gru7l4KT8)  
+
 [Make an Eagle library 2021](https://youtu.be/yBeBbdB5kKs)  
 
 [Make an Eagle schematic 2021](https://youtu.be/8Z8a0uGpT6w)  
