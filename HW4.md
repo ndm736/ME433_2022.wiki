@@ -47,4 +47,6 @@ Follow along with the following videos to make your library, schematic, and boar
 
 [Make an Eagle board 2021](https://youtu.be/Z0DuaV06cbw)  
 
+New this year: it is not necessary to use the Sparkfun CAM file to generate the gerber files. Instead, use the built-in CAM file by clicking the CAM processor button or the Generate CAM data button. If you use the CAM processor, you can edit the CAM file to include layer 200 in the silkscreen gerber file, to include bitmap images. Remember to double check your gerber files in a third party web viewer, like from [Seeed Studio](https://www.seeedstudio.com/fusion_pcb.html). Sometimes the drill file is not added to the right folder, you may need to copy it out of the CAMOutputs/DrillFiles folder into CAMOutputs/GerberFiles.  
+
 **Make a folder called HW4 in your git repo and add your eagle files, including an image of the schematic and an image of the board layout. Submit a link to the folder in Canvas. If you want to order you board, message me so I can do a quick check before you place the order**
