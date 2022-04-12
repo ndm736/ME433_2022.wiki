@@ -32,11 +32,11 @@ _(Subject to change)_
     - **Due:**
         * Eagle files
     - **Assignment:**
-        * HW5 SPI DAC
+        * [Output analog waveforms using an SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW5)
 
 6. **Tuesday 4/19/2022**
     - **Due:**
-        * HW5 SPI DAC
+        * [HW5 SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW5)
     - **Assignment:**
         * HW6 I2C IO expander
 
