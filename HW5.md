@@ -2,7 +2,7 @@
 
 [Using an SPI DAC video 2020](https://youtu.be/0-iUEn8wPMI) (This is 2020's video that uses the 12-bit version of the DAC chip)  
 
-Use the [SPI sample code](https://github.com/ndm736/ME433_2021/tree/master/spi) and [datasheet for the MCP4912](https://www.microchip.com/wwwproducts/en/MCP4912) to generate a 2Hz sine wave and a 1Hz triangle wave. Both should range from 0V to 3.3V. The update rate of the DAC should be at least 50 times faster than the frequency of the signal you are producing.  
+Use the [SPI sample code](https://github.com/ndm736/ME433_2022/tree/main/spi) and [datasheet for the MCP4912](https://www.microchip.com/wwwproducts/en/MCP4912) to generate a 2Hz sine wave and a 1Hz triangle wave. Both should range from 0V to 3.3V. The update rate of the DAC should be at least 50 times faster than the frequency of the signal you are producing.  
 
 Make a folder called HW5 in your repo and upload your code, as well as a screenshot of the output voltages, showing at least 3 cycles of each signal (include the Horizontal Control value in the screenshot so I can verify the frequency).  
 
