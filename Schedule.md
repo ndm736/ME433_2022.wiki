@@ -38,73 +38,73 @@ _(Subject to change)_
     - **Due:**
         * [HW5 SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW5)
     - **Assignment:**
-        * HW6 I2C IO expander
+        * [SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
 
 7. **Thursday 4/21/2022** - Guest lecturer, display and font 
     - **Due:**
-        * HW6 I2C IO expander
+        * [HW6 - SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
     - **Assignment:**
-        * HW7 I2C OLED
+        * [Something with the IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
 
 8. **Tuesday 4/26/2022**
     - **Due:**
-        * HW7 I2C OLED
+        * [HW7 - IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
     - **Assignment:**
-        * HW8 SPI LCD
+        * I2C IO expander  
 
 9. **Thursday 4/28/2022** 
     - **Due:**
-        * HW8 SPI LCD
+        * HW8 - I2C IO expander
     - **Assignment:**
-        * HW9 Accelerometer
+        * I2C OLED  
 
 10. **Tuesday 5/3/2022**
     - **Due:**
-        * HW9 Accelerometer
+        * HW9 - I2C OLED  
     - **Assignment:**
-        * HW10 Neopixel
+        * Neopixel
 
 11. **Thursday 5/5/2022** 
     - **Due:**
         * HW10 Neopixel
     - **Assignment:**
-        * HW11 Programming the Pico
+        * Programming the Pico
 
 12. **Tuesday 5/10/2022**
     - **Due:**
         * HW11 Programming the Pico
     - **Assignment:**
-        * HW12 PWM, Pico display, communication between uC
+        * PWM, UART blue tooth, communication between uC
 
 13. **Thursday 5/12/2022** 
     - **Due:**
-        * HW12 PWM, Pico display, communication between uC
+        * HW12 PWM, UART blue tooth, communication between uC
     - **Assignment:**
-        * HW13 Pico camera
+        * Pico camera
 
 14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
     - **Due:**
         * HW13 Pico camera
     - **Assignment:**
-        * HW14 Filter and DSP
+        * Filter and DSP
 
 15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
     - **Due:**
         * HW14 Filter and DSP
     - **Assignment:**
-        * HW15 Motor control
+        * Motor control
 
 16. **Tuesday 5/24/2022** 
     - **Due:**
         * HW15 Motor Control
     - **Assignment:**
-        * HW16 - CAD, laser cut, 3d print
+        * CAD, laser cut, 3d print
 
 17. **Thursday 5/26/2022** 
     - **Due:**
         * HW16 - CAD, laser cut, 3d print
     - **Assignment:**
-        * HW17 - [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
+        * [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 18. **Tuesday 5/31/2022**
     - **Due:**
