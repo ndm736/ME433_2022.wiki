@@ -40,7 +40,7 @@ _(Subject to change)_
     - **Assignment:**
         * [SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
 
-7. **Thursday 4/21/2022** - Guest lecturer, display and font 
+7. **Thursday 4/21/2022** - Guest lecturer Dan Lynch 
     - **Due:**
         * [HW6 - SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
     - **Assignment:**
