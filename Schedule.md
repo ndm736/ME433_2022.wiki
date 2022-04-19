@@ -38,11 +38,11 @@ _(Subject to change)_
     - **Due:**
         * [HW5 SPI DAC](https://github.com/ndm736/ME433_2022/wiki/HW5)
     - **Assignment:**
-        * [SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
+        * [I2C IO Expander](https://github.com/ndm736/ME433_2022/wiki/HW6) 
 
 7. **Thursday 4/21/2022** - Guest lecturer Dan Lynch 
     - **Due:**
-        * [HW6 - SPI IMU](https://github.com/ndm736/ME433_2022/wiki/HW6) 
+        * [HW6 - I2C IO Expander](https://github.com/ndm736/ME433_2022/wiki/HW6) 
     - **Assignment:**
         * [Something with the IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
 
@@ -50,35 +50,35 @@ _(Subject to change)_
     - **Due:**
         * [HW7 - IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
     - **Assignment:**
-        * I2C IO expander  
+        * I2C OLED 
 
 9. **Thursday 4/28/2022** 
     - **Due:**
-        * HW8 - I2C IO expander
+        * HW8 - I2C OLED
     - **Assignment:**
-        * I2C OLED  
+        * Neopixel  
 
 10. **Tuesday 5/3/2022**
     - **Due:**
-        * HW9 - I2C OLED  
+        * HW9 - Neopixel 
     - **Assignment:**
-        * Neopixel
+        * Raspberry Pi Pico
 
 11. **Thursday 5/5/2022** 
     - **Due:**
-        * HW10 Neopixel
+        * HW10 Pico
     - **Assignment:**
-        * Programming the Pico
+        * Bluetooth
 
 12. **Tuesday 5/10/2022**
     - **Due:**
-        * HW11 Programming the Pico
+        * HW11 Bluetooth
     - **Assignment:**
-        * PWM, UART blue tooth, communication between uC
+        * PWM, communication between uC
 
 13. **Thursday 5/12/2022** 
     - **Due:**
-        * HW12 PWM, UART blue tooth, communication between uC
+        * HW12 PWM, communication between uC
     - **Assignment:**
         * Pico camera
 
