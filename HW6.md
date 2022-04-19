@@ -1,4 +1,4 @@
-(These videos are not very useful because we are using a different IMU and SPI instead of I2C to talk to it, but I'll link to them anyway:) 
+(These videos are not very useful because we are using a different IMU and SPI instead of I2C to talk to it, but I'll link to them anyway:)  
 [IMU video from 2020](https://youtu.be/to7Ir_EsIUE)  
 [IMU video for 2021](https://youtu.be/5K3-SXBroUw)  
 
@@ -12,7 +12,9 @@ This chip measures acceleration (accelerometer) and angular velocity (gyroscopic
 
 The MPU6050 can communicate over I2C or SPI. We will use SPI to keep the communication as fast as possible and free up our I2C pins to talk to an LCD (next week). (Note this is the opposite of what is typically done - displays take a lot of data so SPI, which is really fast, is usually used, and if you have a lot of sensors then you probably want to minimize the number of pins used, for which I2C is better)  
 
-We will write a custom library to communicate with the MPU6050. The IMU contains many
+We will write a custom library to communicate with the MPU6050. The IMU contains many registers that need to be initialized to turn on the sensors and select the desired sensitivities. But first we need to figure out the connections and the low level SPI communication.  
+
+The Stemedu board breaks out the VCC and GND pins, to be connected to 3.3V and ground. The next set of pins, SCL, SDA, XDA, and XCL, are used for communication. The I2C method is preferred, using SCL and SDA, but we will use 
 
 
 
