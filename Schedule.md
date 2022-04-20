@@ -44,7 +44,7 @@ _(Subject to change)_
     - **Due:**
         * [HW6 - I2C IO Expander](https://github.com/ndm736/ME433_2022/wiki/HW6) 
     - **Assignment:**
-        * [Something with the IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
+        * [Using the MPU6050 IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
 
 8. **Tuesday 4/26/2022**
     - **Due:**
