@@ -1,4 +1,4 @@
-[IMU video for 2022](https://youtu.be/to7Ir_EsIUE)
+[IMU video for 2022](https://youtu.be/b-GtperFmIY)
 
 Previous videos using a different IMU, but the same idea behind them:  
 [IMU video from 2020](https://youtu.be/to7Ir_EsIUE)  
