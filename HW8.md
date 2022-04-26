@@ -1,3 +1,5 @@
+[2020 video on the display](https://www.youtube.com/watch?v=F6LFSSA6TWw)  
+
 The [SSD1306](https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf) is a driver for OLED displays. You have a [128x32 pixel I2C breakout board](https://amzn.to/3LloIWX) version in your kit. An OLED display uses individually controllable LEDs as pixels, so it does not need a backlight like a TFT LCD (like on most computer and cellphone screens).  
 
 The pixels can either be on or off, so there is no control over color or brightness. That means the amount of memory it takes to know every pixels value is 128 x 32 = 4096 bits = 512 bytes. That is a very reasonable amount of memory (compared to a color display, which would need 3 color bytes, RGB, per pixel, or  128 x 32 x 3 = 12288 bytes, and that's not a very high resolution display!). So what we'll be able to do is store the value of every pixel inside of an array in the PIC, and update all of the pixels simultaneously to update the display.  
