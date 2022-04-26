@@ -50,11 +50,11 @@ _(Subject to change)_
     - **Due:**
         * [HW7 - IMU](https://github.com/ndm736/ME433_2022/wiki/HW7) 
     - **Assignment:**
-        * I2C OLED 
+        * [I2C OLED display](https://github.com/ndm736/ME433_2022/wiki/HW8) 
 
 9. **Thursday 4/28/2022** 
     - **Due:**
-        * HW8 - I2C OLED
+        * [H8 - I2C OLED display](https://github.com/ndm736/ME433_2022/wiki/HW8)
     - **Assignment:**
         * Neopixel  
 
