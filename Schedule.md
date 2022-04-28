@@ -56,11 +56,11 @@ _(Subject to change)_
     - **Due:**
         * [H8 - I2C OLED display](https://github.com/ndm736/ME433_2022/wiki/HW8)
     - **Assignment:**
-        * Neopixel  
+        * [Neopixel](https://github.com/ndm736/ME433_2022/wiki/HW9)  
 
 10. **Tuesday 5/3/2022**
     - **Due:**
-        * HW9 - Neopixel 
+        * [HW9 - Neopixel](https://github.com/ndm736/ME433_2022/wiki/HW9) 
     - **Assignment:**
         * Raspberry Pi Pico
 
