@@ -68,7 +68,7 @@ _(Subject to change)_
 
 12. **Tuesday 5/10/2022**
     - **Due:**
-        * HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
+        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
     - **Assignment:**
         * Bluetooth, PWM, communication between uC
 
