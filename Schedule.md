@@ -61,48 +61,44 @@ _(Subject to change)_
 10. **Tuesday 5/3/2022**
     - **Due:**
         * [HW9 - Neopixel](https://github.com/ndm736/ME433_2022/wiki/HW9) 
-    - **Assignment:**
-        * Raspberry Pi Pico
 
 11. **Thursday 5/5/2022** 
-    - **Due:**
-        * HW10 Pico
-    - **Assignment:**
-        * Bluetooth
+    - **Assignment:**  
+        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
 
 12. **Tuesday 5/10/2022**
     - **Due:**
-        * HW11 Bluetooth
+        * HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
     - **Assignment:**
-        * PWM, communication between uC
+        * Bluetooth, PWM, communication between uC
 
 13. **Thursday 5/12/2022** 
     - **Due:**
-        * HW12 PWM, communication between uC
+        * HW11 Bluetooth, PWM, communication between uC
     - **Assignment:**
         * Pico camera
 
 14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
     - **Due:**
-        * HW13 Pico camera
+        * HW12 Pico camera
     - **Assignment:**
         * Filter and DSP
 
 15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
     - **Due:**
-        * HW14 Filter and DSP
+        * HW13 Filter and DSP
     - **Assignment:**
         * Motor control
 
 16. **Tuesday 5/24/2022** 
     - **Due:**
-        * HW15 Motor Control
+        * HW14 Motor Control
     - **Assignment:**
         * CAD, laser cut, 3d print
 
 17. **Thursday 5/26/2022** 
     - **Due:**
-        * HW16 - CAD, laser cut, 3d print
+        * HW15 - CAD, laser cut, 3d print
     - **Assignment:**
         * [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
