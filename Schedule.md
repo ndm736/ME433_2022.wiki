@@ -62,25 +62,26 @@ _(Subject to change)_
     - **Due:**
         * [HW9 - Neopixel](https://github.com/ndm736/ME433_2022/wiki/HW9) 
 
-11. **Thursday 5/5/2022** 
-    - **Assignment:**  
-        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
+11. **Thursday 5/5/2022**   
 
 12. **Tuesday 5/10/2022**
-    - **Due:**
-        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10)  
-    - **Assignment:**
-        * Bluetooth, PWM, communication between uC
+    - **Assignment:**  
+        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10) 
 
 13. **Thursday 5/12/2022** 
     - **Due:**
-        * HW11 Bluetooth, PWM, communication between uC
+        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2022/wiki/HW10) 
     - **Assignment:**
-        * Pico camera
+        * [Pico reads a camera](https://github.com/ndm736/ME433_2022/wiki/HW11)
+
+    - **Due:**
+        * HW11 Bluetooth, PWM, communication between uC
+
+
 
 14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
     - **Due:**
-        * HW12 Pico camera
+        * [HW11 - Pico reads a camera](https://github.com/ndm736/ME433_2022/wiki/HW11)
     - **Assignment:**
         * Filter and DSP
 
