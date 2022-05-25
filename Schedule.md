@@ -74,44 +74,38 @@ _(Subject to change)_
     - **Assignment:**
         * [Pico reads a camera](https://github.com/ndm736/ME433_2022/wiki/HW11)
 
-14. **Tuesday 5/17/2022** - Guest lecturer, filters and dsp
+14. **Tuesday 5/17/2022** - Guest lecturer, openCV and rapid prototyping
     - **Due:**
         * [HW11 - Pico reads a camera](https://github.com/ndm736/ME433_2022/wiki/HW11)
-    - **Assignment:**
-        * Filter and DSP
 
-15. **Thursday 5/19/2022** - Guest lecturer, motor selection and control
-    - **Due:**
-        * HW13 Filter and DSP
-    - **Assignment:**
-        * Motor control
+15. **Thursday 5/19/2022** - Guest lecturer, mechatronics design
 
 16. **Tuesday 5/24/2022** 
-    - **Due:**
-        * HW14 Motor Control
+    - **Lecture:**
+        * CAD and design for the laser cutter
     - **Assignment:**
-        * CAD, laser cut, 3d print, Bluetooth, PWM, communication between uC
+        * [HW12 - Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 17. **Thursday 5/26/2022** 
-    - **Due:**
-        * HW15 - CAD, laser cut, 3d print, Bluetooth, PWM, communication between uC
+    - **Lecture:**
+        * PWM, Motor control, Bluetooth, communication between microcontrollers  
     - **Assignment:**
-        * [Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
+        * [HW12 - Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 18. **Tuesday 5/31/2022**
-    - **Due:**
-        * Work on Tech Cup
+    - **Lecture:**
+        * Soldering and 3d printing
     - **Assignment:**
-        * Work on Tech Cup
+        * [HW12 - Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 19. **Thursday 6/2/2022** 
-    - **Due:**
+    - **Lecture:**
         * Work on Tech Cup
     - **Assignment:**
-        * Work on Tech Cup
+        * [HW12 - Tech Cup 2022](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022)
 
 20. **Thursday 6/9/2022**  
-    - **Tech Cup, 3-5pm**  
+    - **[Tech Cup](https://github.com/ndm736/ME433_2022/wiki/Tech-Cup-2022), 3-5pm**  
     - **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
 
 **Git content and Canvas demo videos are due by Thursday, June 9, at 5pm.**  
