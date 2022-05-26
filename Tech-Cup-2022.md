@@ -1,5 +1,9 @@
 The Tech Cup is a line following race. Your assignment is to build a mobile robot that can follow the line. There will be awards for the Fastest Lap, the Best Design, and the Most Dangerous Robot.
 
+There will be a few steps to complete:
+
+* 
+
 Example images
 
 ![](https://github.com/ndm736/ME433_2022/blob/main/img/tech_cup/tech-cup-2018.jpg)
