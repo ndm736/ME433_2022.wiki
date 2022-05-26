@@ -2,7 +2,9 @@ The Tech Cup is a line following race. Your assignment is to build a mobile robo
 
 There will be a few steps to complete:
 
-* 
+* [Bluetooth with the HC-06](https://github.com/ndm736/ME433_2022/wiki/HC06)
+* [Serial communication with the Pico](https://github.com/ndm736/ME433_2022/wiki/PicoSerial)
+* [Driving motors with the PIC](https://github.com/ndm736/ME433_2022/wiki/PicMotors)
 
 Example images
 
