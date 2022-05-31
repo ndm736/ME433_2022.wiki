@@ -1,10 +1,13 @@
 [Here is an example robot](https://cad.onshape.com/documents/c72f55550d5a2e04acf93f29/w/0af1718f592265b889bea95e/e/af3ccb67b5387626a170daf2) designed in onshape.  
 
 ![](https://github.com/ndm736/ME433_2022/blob/main/img/example_robot.png)
-The robot uses some 1/2" and 3/8" 4-40 screws and nuts to connect the 0.117" acrylic. 3M screws connect the wheels to the motors. 1" 2-56 screws and nuts connect the motors to the acrylic.
+
+The robot uses some 1/2" and 3/8" [4-40 screws](https://www.mcmaster.com/90272A110/) and [nuts](https://www.mcmaster.com/90480A005/) to connect the 0.117" acrylic. [3M screws](https://www.mcmaster.com/92005A118/) connect the wheels to the motors, with [3" o-rings](https://www.mcmaster.com/9452K163/) as tires. [1" 2-56 screws](https://www.mcmaster.com/91772A086/) and nuts connect the motors to the acrylic.
 
 ![](https://github.com/ndm736/ME433_2022/blob/main/img/example_robot_pivot.png) 
+
 It is hard to know what angle the camera should be, you might need to play with it. This design connects the PCB with the camera to the robot on a pivot point and screws in slots that can be tightened in a variety of spots to try different camera positions.
 
 ![](https://github.com/ndm736/ME433_2022/blob/main/img/example_robot_top.png)
+
 To save time in the design, spaces were left for the motors and battery packs, and a rough size of the PCB was made to estimate the connection points. The blue acrylic that connect the PCBs to the robot sides have slots instead of holes for adjustability.
