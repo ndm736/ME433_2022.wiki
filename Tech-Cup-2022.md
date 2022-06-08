@@ -4,6 +4,7 @@ Here are a bunch of steps to test the parts as you go:
 
 * [Bluetooth with the HC-06](https://github.com/ndm736/ME433_2022/wiki/HC06)
 * [Serial communication with the Pico](https://github.com/ndm736/ME433_2022/wiki/PicoSerial)
+* [Oops I soldered my HC-06 to the Pico and need to change the settings](https://github.com/ndm736/ME433_2022/wiki/PicoHC06)
 * [Driving motors with the PIC](https://github.com/ndm736/ME433_2022/wiki/PicMotors)
 * [Example robot](https://github.com/ndm736/ME433_2022/wiki/ExampleRobot)
 
