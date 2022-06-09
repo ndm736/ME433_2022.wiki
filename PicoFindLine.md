@@ -165,4 +165,4 @@ plt.plot(ind,r,'r-',ind,g,'g-',ind,b,'b-')
 plt.locator_params(nbins=5, axis='x')
 plt.locator_params(nbins=10, axis='y')
 plt.show()
-```py
+```
