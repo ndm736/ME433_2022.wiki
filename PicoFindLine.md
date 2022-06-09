@@ -3,7 +3,7 @@ The following Pico code takes an image every time a newline is received over USB
 
 ```py
 import board
-
+from ulab import numpy as np
 from adafruit_ov7670 import (
     OV7670,
     OV7670_SIZE_DIV16,
