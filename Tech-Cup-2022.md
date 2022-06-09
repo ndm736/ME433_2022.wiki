@@ -8,6 +8,8 @@ Here are a bunch of steps to test the parts as you go:
 * [Find the line with the Pico](https://github.com/ndm736/ME433_2022/wiki/PicoFindLine)
 * [Driving motors with the PIC](https://github.com/ndm736/ME433_2022/wiki/PicMotors)
 * [Example robot](https://github.com/ndm736/ME433_2022/wiki/ExampleRobot)
+* [Sample code for the Pico and Pic to follow the line](https://github.com/ndm736/ME433_2022/wiki/TechCupSampleCode)
+
 
 Use the Raspberry Pi Pico to read the camera and find the line. Have the Pic read data from the Pico and control two brushed DC motors to drive the robot. Build the robot out of laser cut acrylic and 3d printed parts. It is up to you whether to try to go fast, have neat features, or just look cool. 
 
